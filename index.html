@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="tr" data-default-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nolva Games — Bağımsız Mobil Oyun Stüdyosu</title>
+  <meta name="description" content="Nolva Games: Nocturne Blade ve Lantern Road (Fener Yolu) oyunlarının yaratıcısı bağımsız mobil oyun stüdyosu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-scrolling-started="false">
+
+  <!-- NAVIGATION -->
+  <header class="nav_component">
+    <div class="container">
+      <nav class="nav_inner" aria-label="Main Navigation">
+        <a href="index.html" class="brand_logo">
+          <span class="brand_mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M5 19V5h3.2l7.6 9.3V5H19v14h-3.1L8.2 9.6V19H5Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>NOLVA <span class="brand_sub">GAMES</span></span>
+        </a>
+
+        <div class="nav_links">
+          <a href="#games" class="nav_link" data-i18n="nav_games">Oyunlarımız</a>
+          <a href="#craft" class="nav_link" data-i18n="nav_craft">Yaklaşımımız</a>
+          <a href="#studio" class="nav_link" data-i18n="nav_studio">Stüdyo</a>
+          <a href="privacy-policy.html" class="nav_link" data-i18n="nav_privacy">Gizlilik</a>
+        </div>
+
+        <div class="nav_actions">
+          <div class="lang_toggle" role="group" aria-label="Language Switcher">
+            <button type="button" class="lang_btn is-active" data-lang="tr">TR</button>
+            <button type="button" class="lang_btn" data-lang="en">EN</button>
+          </div>
+          <a href="#contact" class="btn_pill btn_dark nav_cta_desktop">
+            <span data-i18n="nav_cta">İletişime Geç</span>
+            <span class="arrow">→</span>
+          </a>
+          <button type="button" id="navBurger" class="nav_burger" aria-label="Menu">
+            <span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="mobile_menu">
+    <a href="#games" data-i18n="nav_games">Oyunlarımız</a>
+    <a href="#craft" data-i18n="nav_craft">Yaklaşımımız</a>
+    <a href="#studio" data-i18n="nav_studio">Stüdyo</a>
+    <a href="privacy-policy.html" data-i18n="nav_privacy">Gizlilik</a>
+    <a href="#contact" data-i18n="nav_cta">İletişime Geç</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero_section">
+      <div class="container">
+        <div class="eyebrow_pill reveal">
+          <span class="eyebrow_dot"></span>
+          <span data-i18n="hero_badge">Bağımsız Mobil Oyun Stüdyosu • iOS &amp; Android</span>
+        </div>
+
+        <div class="hero_grid reveal">
+          <h1 class="hero_title">
+            <span data-i18n="hero_h1_1">Karanlıkta parlayan,</span><br />
+            <span class="muted_word" data-i18n="hero_h1_2">unutulmaz mobil dünyalar.</span>
+          </h1>
+          <div class="hero_right">
+            <p class="hero_desc" data-i18n="hero_desc">
+              Nolva Games olarak; sıkı oynanış mekaniklerini, atmosferik sanat yönetimini ve yüksek mobil performansı tek bir yaratıcı akışta birleştiriyoruz.
+            </p>
+            <div class="hero_cta_row">
+              <a href="#games" class="btn_pill btn_dark">
+                <span data-i18n="hero_btn_games">Oyunlarımızı Keşfet</span>
+                <span class="arrow">→</span>
+              </a>
+              <a href="privacy-policy.html" class="btn_pill btn_light">
+                <span data-i18n="hero_btn_privacy">Gizlilik Politikası</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- DUAL GAME HERO BENTO -->
+        <div class="hero_bento reveal">
+          <a href="#nocturne-blade" class="hero_game_tile">
+            <img src="assets/nocturne/shot-2.jpg" alt="Nocturne Blade gameplay" class="hero_tile_bg" />
+            <div class="hero_tile_scrim"></div>
+            <div class="hero_tile_top">
+              <span class="tile_badge"><span class="dot_violet"></span><span data-i18n="tile_nb_badge">2.5D Aksiyon RPG</span></span>
+              <span class="tile_arrow_circle">↗</span>
+            </div>
+            <div class="hero_tile_body">
+              <img src="assets/nocturne/icon.jpg" alt="Nocturne Blade Icon" class="game_icon_sm" />
+              <div>
+                <h2 class="hero_tile_title">NOCTURNE BLADE</h2>
+                <p class="hero_tile_sub" data-i18n="tile_nb_sub">Gece Paris'inde alev kılıcı, 1v1 boss düelloları ve 27 eşsiz ekipman.</p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#lantern-road" class="hero_game_tile">
+            <img src="assets/lantern/shot-1.jpg" alt="Lantern Road gameplay" class="hero_tile_bg" style="object-position: center 42%;" />
+            <div class="hero_tile_scrim"></div>
+            <div class="hero_tile_top">
+              <span class="tile_badge"><span class="dot_amber"></span><span data-i18n="tile_lr_badge">Taktiksel Bulmaca</span></span>
+              <span class="tile_arrow_circle">↗</span>
+            </div>
+            <div class="hero_tile_body">
+              <img src="assets/lantern/icon.jpg" alt="Lantern Road Icon" class="game_icon_sm" />
+              <div>
+                <h2 class="hero_tile_title">LANTERN ROAD</h2>
+                <p class="hero_tile_sub" data-i18n="tile_lr_sub">Son alevi taşı. Karanlık kaleye giden güvenli yolu stratejiyle çöz.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL MARQUEE -->
+    <div class="ticker_wrap" aria-hidden="true">
+      <div class="ticker_track">
+        <span class="ticker_item">NOLVA GAMES <span class="ticker_sep"></span></span>
+        <span class="ticker_item">NOCTURNE BLADE <span class="ticker_sep"></span></span>
+        <span class="ticker_item">LANTERN ROAD • FENER YOLU <span class="ticker_sep"></span></span>
+        <span class="ticker_item">GOOGLE PLAY &amp; APP STORE <span class="ticker_sep"></span></span>
+        <span class="ticker_item">60 FPS MOBILE CRAFT <span class="ticker_sep"></span></span>
+        <span class="ticker_item">NOLVA GAMES <span class="ticker_sep"></span></span>
+        <span class="ticker_item">NOCTURNE BLADE <span class="ticker_sep"></span></span>
+        <span class="ticker_item">LANTERN ROAD • FENER YOLU <span class="ticker_sep"></span></span>
+        <span class="ticker_item">GOOGLE PLAY &amp; APP STORE <span class="ticker_sep"></span></span>
+        <span class="ticker_item">60 FPS MOBILE CRAFT <span class="ticker_sep"></span></span>
+      </div>
+    </div>
+
+    <!-- DARK SHOWCASE SECTION: OUR GAMES -->
+    <section id="games" class="showcase_section">
+      <div class="container">
+        <div class="section_header reveal">
+          <div>
+            <p class="section_eyebrow" data-i18n="showcase_eyebrow">PORTFÖY &amp; VİTRİN</p>
+            <h2 class="section_title" data-i18n="showcase_title">Nitelikli oyunlar, özenli deneyim.</h2>
+          </div>
+          <p class="section_lead" data-i18n="showcase_lead">
+            Her projemizde önce oynanış hissini kusursuzlaştırıyor, ardından dünyasını özgün bir görsel dille inşa ediyoruz.
+          </p>
+        </div>
+
+        <!-- GAME 01: NOCTURNE BLADE -->
+        <article id="nocturne-blade" class="game_showcase_card theme-nocturne reveal">
+          <div class="game_card_header">
+            <div class="game_identity">
+              <img src="assets/nocturne/icon.jpg" alt="Nocturne Blade App Icon" class="game_icon_lg" />
+              <div>
+                <p class="game_num" data-i18n="nb_num">OYUN 01 • AKSİYON</p>
+                <h3 class="game_name">NOCTURNE BLADE</h3>
+                <div class="tag_row">
+                  <span class="meta_tag accent-violet" data-i18n="nb_tag1">2.5D Beat-'em-Up</span>
+                  <span class="meta_tag" data-i18n="nb_tag2">Paris 2121</span>
+                  <span class="meta_tag" data-i18n="nb_tag3">4 Dil Desteği</span>
+                </div>
+              </div>
+            </div>
+            <div class="game_card_actions">
+              <a href="privacy-nocturne-blade.html" class="btn_pill btn_outline_dark">
+                <span data-i18n="nb_privacy_btn">Gizlilik Politikası</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="game_content_split">
+            <div>
+              <p class="game_story" data-i18n="nb_story">
+                Yağmurlu 2121 Paris sokaklarında alevli katananla düşman dalgalarına karşı hayatta kal. Gelen alev toplarını kalkanınla düşmana sektir, 27 farklı kılıç, alev büyüsü ve tılsımı Lv.5'e yükselterek 1v1 Boss düellolarında efsane ol.
+              </p>
+
+              <div class="feature_list">
+                <div class="feature_row">
+                  <span class="feature_bullet">01</span>
+                  <div>
+                    <strong data-i18n="nb_f1_t">Hızlı Kombo &amp; Sektirme Sistemi</strong>
+                    <span data-i18n="nb_f1_d">3'lü kılıç kombosu, kalkanla mermi sektirme ve özelleştirilebilir dokunmatik HUD.</span>
+                  </div>
+                </div>
+                <div class="feature_row">
+                  <span class="feature_bullet">02</span>
+                  <div>
+                    <strong data-i18n="nb_f2_t">27 Yükseltilebilir Ekipman</strong>
+                    <span data-i18n="nb_f2_d">9 kılıç, 9 alev büyüsü ve 9 tılsım ile kendi dövüş tarzını oluştur.</span>
+                  </div>
+                </div>
+                <div class="feature_row">
+                  <span class="feature_bullet">03</span>
+                  <div>
+                    <strong data-i18n="nb_f3_t">Destansı 1v1 Boss Düelloları</strong>
+                    <span data-i18n="nb_f3_d">Her 100 öldürmede özel saldırı desenlerine sahip Boss'larla yüzleş.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="store_badges">
+                <span class="store_chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17c0 .5.2.9.6 1.2l9.5-9.7L3.6 2.3zm10.9 10.9-2.2 2.2 6.8 3.9c.7.4 1.5-.1 1.5-.9 0-.4-.2-.7-.5-.9l-5.6-4.3zM20.1 9.5l-5.6-3.2-2.2 2.2 2.2 2.2 5.6-3.2c.6-.4.6-1.3 0-1.7z"/></svg>
+                  Google Play
+                </span>
+                <span class="store_chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 19.5c-.8 1.2-1.7 2.4-3 2.4-1.3 0-1.7-.8-3.2-.8-1.5 0-2 .8-3.2.8-1.3 0-2.2-1.3-3-2.5-1.7-2.4-3-6.8-1.2-9.8.9-1.5 2.4-2.4 4.1-2.4 1.3 0 2.5.9 3.3.9.8 0 2.2-1.1 3.8-.9.6 0 2.5.3 3.7 2-.1.1-2.2 1.3-2.2 3.8 0 3 2.7 4 2.7 4.1-.1.1-.4 1.4-1.8 2.4zM15.6 5.6c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+                  App Store
+                </span>
+              </div>
+            </div>
+
+            <!-- Interactive 16:9 Gallery -->
+            <div class="slider_box">
+              <div class="slider_stage" data-lightbox>
+                <img id="nbSliderImg" src="assets/nocturne/shot-1.jpg" data-lightbox-src="assets/nocturne/shot-1.jpg" alt="Nocturne Blade Screenshot" class="slider_img" />
+                <span class="zoom_hint" aria-hidden="true">⤢</span>
+                <div class="slider_controls">
+                  <span id="nbSliderCaption" class="slider_caption">Destansı Boss Savaşları</span>
+                  <div class="slider_arrows">
+                    <button type="button" id="nbPrev" class="slider_btn" aria-label="Previous">←</button>
+                    <button type="button" id="nbNext" class="slider_btn" aria-label="Next">→</button>
+                  </div>
+                </div>
+              </div>
+              <div class="slider_thumbs">
+                <button type="button" class="thumb_btn is-active" aria-label="Slide 1"><img src="assets/nocturne/shot-1.jpg" alt="Boss Duels" /></button>
+                <button type="button" class="thumb_btn" aria-label="Slide 2"><img src="assets/nocturne/shot-2.jpg" alt="Endless Action" /></button>
+                <button type="button" class="thumb_btn" aria-label="Slide 3"><img src="assets/nocturne/shot-3.jpg" alt="Rewards and Shop" /></button>
+                <button type="button" class="thumb_btn" aria-label="Slide 4"><img src="assets/nocturne/shot-4.jpg" alt="Upgrade Hero" /></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- GAME 02: LANTERN ROAD (FENER YOLU) -->
+        <article id="lantern-road" class="game_showcase_card theme-lantern reveal">
+          <div class="game_card_header">
+            <div class="game_identity">
+              <img src="assets/lantern/icon.jpg" alt="Lantern Road App Icon" class="game_icon_lg" />
+              <div>
+                <p class="game_num" data-i18n="lr_num">OYUN 02 • BULMACA &amp; STRATEJİ</p>
+                <h3 class="game_name">LANTERN ROAD <span style="font-weight:500;opacity:0.55;font-size:0.65em;">• Fener Yolu</span></h3>
+                <div class="tag_row">
+                  <span class="meta_tag accent-amber" data-i18n="lr_tag1">İzometrik Bulmaca</span>
+                  <span class="meta_tag" data-i18n="lr_tag2">Karanlık Fantezi</span>
+                  <span class="meta_tag" data-i18n="lr_tag3">Tek Oyunculu</span>
+                </div>
+              </div>
+            </div>
+            <div class="game_card_actions">
+              <a href="privacy-lantern-road.html" class="btn_pill btn_outline_dark">
+                <span data-i18n="nb_privacy_btn">Gizlilik Politikası</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="game_content_split">
+            <div>
+              <p class="game_story" data-i18n="lr_story">
+                Karanlık çöktü ve son ateş senin ellerinde. Fenerinin sıcak ışığıyla sisli taş köprüleri aş, devriye gezen iskelet nöbetçilerin hareketlerini önceden hesapla ve tek bir yanlış adım atmadan kalenin fener kulesine ulaş.
+              </p>
+
+              <div class="feature_list">
+                <div class="feature_row">
+                  <span class="feature_bullet">01</span>
+                  <div>
+                    <strong data-i18n="lr_f1_t">Stratejik Adım &amp; Ritim Bulmacaları</strong>
+                    <span data-i18n="lr_f1_d">Her hamle önemli: düşman devriyelerini oku, tuzaklardan sıyrıl ve en az adımda bitir.</span>
+                  </div>
+                </div>
+                <div class="feature_row">
+                  <span class="feature_bullet">02</span>
+                  <div>
+                    <strong data-i18n="lr_f2_t">Sıcak &amp; Gizemli Low-Poly 3D Dünya</strong>
+                    <span data-i18n="lr_f2_d">Ay ışığı altındaki kaleler, fener parıltıları ve elle tasarlanmış atmosferik bölümler.</span>
+                  </div>
+                </div>
+                <div class="feature_row">
+                  <span class="feature_bullet">03</span>
+                  <div>
+                    <strong data-i18n="lr_f3_t">Tek Elle Rahat Mobil Oynanış</strong>
+                    <span data-i18n="lr_f3_d">Dikey ekran tasarımı ve akıllı ipucu sistemiyle her yerde keyifle oyna.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="store_badges">
+                <span class="store_chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17c0 .5.2.9.6 1.2l9.5-9.7L3.6 2.3zm10.9 10.9-2.2 2.2 6.8 3.9c.7.4 1.5-.1 1.5-.9 0-.4-.2-.7-.5-.9l-5.6-4.3zM20.1 9.5l-5.6-3.2-2.2 2.2 2.2 2.2 5.6-3.2c.6-.4.6-1.3 0-1.7z"/></svg>
+                  Google Play
+                </span>
+                <span class="store_chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 19.5c-.8 1.2-1.7 2.4-3 2.4-1.3 0-1.7-.8-3.2-.8-1.5 0-2 .8-3.2.8-1.3 0-2.2-1.3-3-2.5-1.7-2.4-3-6.8-1.2-9.8.9-1.5 2.4-2.4 4.1-2.4 1.3 0 2.5.9 3.3.9.8 0 2.2-1.1 3.8-.9.6 0 2.5.3 3.7 2-.1.1-2.2 1.3-2.2 3.8 0 3 2.7 4 2.7 4.1-.1.1-.4 1.4-1.8 2.4zM15.6 5.6c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+                  App Store
+                </span>
+              </div>
+            </div>
+
+            <!-- 3-Column Portrait Showcase Strip -->
+            <div class="portrait_gallery">
+              <div class="portrait_shot" data-lightbox>
+                <img src="assets/lantern/shot-1.jpg" alt="Lantern Road Carry the Last Flame" />
+                <span class="zoom_hint" aria-hidden="true">⤢</span>
+              </div>
+              <div class="portrait_shot" data-lightbox>
+                <img src="assets/lantern/shot-2.jpg" alt="Lantern Road Level 6 Puzzle" />
+                <span class="zoom_hint" aria-hidden="true">⤢</span>
+              </div>
+              <div class="portrait_shot" data-lightbox>
+                <img src="assets/lantern/shot-3.jpg" alt="Lantern Road Beacon Tower" />
+                <span class="zoom_hint" aria-hidden="true">⤢</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4-PILLAR CRAFT BENTO -->
+    <section id="craft" class="light_section">
+      <div class="container">
+        <div class="section_header reveal">
+          <div>
+            <p class="section_eyebrow" data-i18n="craft_eyebrow">STÜDYO YAKLAŞIMI</p>
+            <h2 class="section_title" data-i18n="craft_title">Oyunlarımızı büyüten dört temel ilke.</h2>
+          </div>
+          <p class="section_lead" data-i18n="craft_lead">
+            Küçük ve çevik bir ekip olarak büyük stüdyo kalitesini, hızlı karar alma ve detay takıntısıyla birleştiriyoruz.
+          </p>
+        </div>
+
+        <div class="pillars_grid">
+          <div class="pillar_card reveal">
+            <div class="pillar_top">
+              <span class="pillar_num">01</span>
+              <span class="pillar_icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01M17.3 5H6.7A4.7 4.7 0 0 0 2 9.7v4.6A4.7 4.7 0 0 0 6.7 19h10.6a4.7 4.7 0 0 0 4.7-4.7V9.7A4.7 4.7 0 0 0 17.3 5Z"/></svg>
+              </span>
+            </div>
+            <div>
+              <h3 class="pillar_title" data-i18n="p1_t">Oyun Tasarımı</h3>
+              <p class="pillar_desc" data-i18n="p1_d">İlk 10 saniyede kavranan, ustalaşması saatler süren tatmin edici temel döngüler.</p>
+            </div>
+          </div>
+
+          <div class="pillar_card reveal">
+            <div class="pillar_top">
+              <span class="pillar_num">02</span>
+              <span class="pillar_icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-5-4.5-8.6-10-8.6Z"/></svg>
+              </span>
+            </div>
+            <div>
+              <h3 class="pillar_title" data-i18n="p2_t">Sanat &amp; Atmosfer</h3>
+              <p class="pillar_desc" data-i18n="p2_d">Piksel sanattan stilize low-poly 3D'ye kadar her oyuna özel, akılda kalıcı görsel kimlik.</p>
+            </div>
+          </div>
+
+          <div class="pillar_card reveal">
+            <div class="pillar_top">
+              <span class="pillar_num">03</span>
+              <span class="pillar_icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </span>
+            </div>
+            <div>
+              <h3 class="pillar_title" data-i18n="p3_t">Mobil Performans</h3>
+              <p class="pillar_desc" data-i18n="p3_d">Android ve iOS cihazlarda kararlı 60 FPS, düşük pil tüketimi ve ergonomik kontroller.</p>
+            </div>
+          </div>
+
+          <div class="pillar_card reveal">
+            <div class="pillar_top">
+              <span class="pillar_num">04</span>
+              <span class="pillar_icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+            </div>
+            <div>
+              <h3 class="pillar_title" data-i18n="p4_t">Adil Yayın Modeli</h3>
+              <p class="pillar_desc" data-i18n="p4_d">Oyuncuyu boğmayan reklam dengesi, şeffaf gizlilik politikası ve düzenli içerik güncellemeleri.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO MANIFESTO & STATS BENTO -->
+    <section id="studio" class="manifesto_section">
+      <div class="container">
+        <div class="manifesto_grid">
+          <div class="manifesto_card reveal">
+            <p class="section_eyebrow" data-i18n="man_eyebrow">UÇTAN UCA ÜRETİM</p>
+            <h2 class="section_title" style="font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:14px;" data-i18n="man_title">
+              Fikirden mağazaya tek akışta üretim.
+            </h2>
+            <p class="section_lead" style="max-width:none;" data-i18n="man_lead">
+              Prototipten mağaza optimizasyonuna kadar tüm süreçleri kendi bünyemizde, doğrudan oyuncu geri bildirimleriyle geliştiriyoruz.
+            </p>
+
+            <div class="process_list">
+              <div class="process_item">
+                <span class="process_step">01</span>
+                <div>
+                  <h4 data-i18n="s1_t">Oynanabilir Prototip</h4>
+                  <p data-i18n="s1_d">Önce eğlenceyi ve kontrol hissini test ederiz; çalışmayan fikirleri erken eleriz.</p>
+                </div>
+              </div>
+              <div class="process_item">
+                <span class="process_step">02</span>
+                <div>
+                  <h4 data-i18n="s2_t">Özgün Sanat &amp; Ses Tasarımı</h4>
+                  <p data-i18n="s2_d">Görsel stil, vuruş hissi, müzik ve ses efektlerini tek bir atmosferde birleştiririz.</p>
+                </div>
+              </div>
+              <div class="process_item">
+                <span class="process_step">03</span>
+                <div>
+                  <h4 data-i18n="s3_t">Cihaz &amp; Mağaza Optimizasyonu</h4>
+                  <p data-i18n="s3_d">Farklı ekran oranları, çoklu dil desteği ve yüksek kare hızı için titiz optimizasyon.</p>
+                </div>
+              </div>
+              <div class="process_item">
+                <span class="process_step">04</span>
+                <div>
+                  <h4 data-i18n="s4_t">Küresel Yayın &amp; Destek</h4>
+                  <p data-i18n="s4_d">Google Play ve App Store standartlarına tam uyum, güvenli ödeme ve sürekli destek.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats_bento reveal">
+            <div class="stat_tile is-dark">
+              <span class="stat_val">02</span>
+              <span class="stat_label" data-i18n="stat1_l">Yayına Hazır &amp; Aktif Mobil Oyun</span>
+            </div>
+            <div class="stat_tile">
+              <span class="stat_val">60</span>
+              <span class="stat_label" data-i18n="stat2_l">Hedef Mobil Kare Hızı Akıcılığı</span>
+            </div>
+            <div class="stat_tile">
+              <span class="stat_val">4+</span>
+              <span class="stat_label" data-i18n="stat3_l">Desteklenen Oyun İçi Dil (TR / EN / DE / ZH)</span>
+            </div>
+            <div class="stat_tile is-dark">
+              <span class="stat_val">iOS &amp;<br/>Android</span>
+              <span class="stat_label" data-i18n="stat4_l">Çapraz Platform — Google Play &amp; App Store</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="studio_footer">
+    <div class="container">
+      <div class="footer_cta_box reveal">
+        <div>
+          <h2 class="footer_cta_title" data-i18n="f_cta_title">Sorularınız, destek talepleriniz veya iş birliği için buradayız.</h2>
+          <p class="footer_cta_sub" data-i18n="f_cta_sub">
+            Oyunlarımız hakkında geri bildirim paylaşmak, teknik destek almak veya basın kiti istemek için bize doğrudan ulaşabilirsiniz.
+          </p>
+        </div>
+        <div class="footer_cta_actions">
+          <a href="mailto:mustafa.cici12@hotmail.com" class="btn_pill btn_light">
+            <span data-i18n="f_cta_mail">E-posta Gönder</span>
+            <span class="arrow">→</span>
+          </a>
+          <button type="button" id="copyEmailBtn" data-email="mustafa.cici12@hotmail.com" class="btn_pill btn_outline_dark">
+            <span data-i18n="f_cta_copy">Adresi Kopyala</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer_main_grid">
+        <div>
+          <a href="index.html" class="brand_logo" style="color:#fff;">
+            <span class="brand_mark" style="background:#fff;color:#141518;" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M5 19V5h3.2l7.6 9.3V5H19v14h-3.1L8.2 9.6V19H5Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span>NOLVA <span class="brand_sub">GAMES</span></span>
+          </a>
+          <p class="footer_brand_p" data-i18n="f_brand_p">
+            Atmosferik mobil aksiyon ve bulmaca oyunları üreten bağımsız oyun stüdyosu.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer_col_title" data-i18n="f_col_games">Oyunlar</p>
+          <ul class="footer_links">
+            <li><a href="#nocturne-blade">Nocturne Blade</a></li>
+            <li><a href="#lantern-road">Lantern Road (Fener Yolu)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer_col_title" data-i18n="f_col_studio">Stüdyo</p>
+          <ul class="footer_links">
+            <li><a href="#craft" data-i18n="nav_craft">Yaklaşımımız</a></li>
+            <li><a href="#studio" data-i18n="nav_studio">Stüdyo</a></li>
+            <li><a href="mailto:mustafa.cici12@hotmail.com" data-i18n="f_link_support">Oyuncu Desteği</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer_col_title" data-i18n="f_col_legal">Yasal &amp; Gizlilik</p>
+          <ul class="footer_links">
+            <li><a href="privacy-policy.html" data-i18n="hero_btn_privacy">Gizlilik Politikası</a></li>
+            <li><a href="privacy-nocturne-blade.html">Nocturne Blade Privacy</a></li>
+            <li><a href="privacy-lantern-road.html">Lantern Road Privacy</a></li>
+            <li><a href="privacy-policy.html#terms" data-i18n="f_link_terms">Kullanım Koşulları</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer_bottom">
+        <span>© 2026 Nolva Games. <span data-i18n="f_rights">Tüm hakları saklıdır.</span></span>
+        <span>mustafa.cici12@hotmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULLSCREEN LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+    <button type="button" id="lightboxClose" class="lightbox_close" aria-label="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Expanded game screenshot" class="lightbox_img" />
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
