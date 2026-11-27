@@ -1,22 +1,22 @@
 /* ==========================================================================
-   NOLVA GAMES — Interactive UI, Bilingual TR/EN Engine, Slider, Smooth TOC & Lightbox
+   YÜKSEL KARCI — Interactive UI, Bilingual TR/EN Engine, Slider, Smooth TOC & Lightbox
    ========================================================================== */
 
 (function () {
   const I18N = {
     tr: {
       nav_games: "Oyunlarımız",
-      nav_craft: "Yaklaşımımız",
-      nav_studio: "Stüdyo",
+      nav_craft: "Yaklaşım",
       nav_privacy: "Gizlilik",
+      nav_terms: "Koşullar",
       nav_cta: "İletişime Geç",
 
-      hero_badge: "Bağımsız Mobil Oyun Stüdyosu • iOS & Android",
+      hero_badge: "Bağımsız Mobil Oyun Geliştiricisi • iOS & Android",
       hero_h1_1: "Karanlıkta parlayan,",
       hero_h1_2: "unutulmaz mobil dünyalar.",
       hero_desc:
-        "Nolva Games olarak; sıkı oynanış mekaniklerini, atmosferik sanat yönetimini ve yüksek mobil performansı tek bir yaratıcı akışta birleştiriyoruz.",
-      hero_btn_games: "Oyunlarımızı Keşfet",
+        "Sıkı oynanış mekaniklerini, atmosferik sanat yönetimini ve yüksek mobil performansı tek bir yaratıcı akışta birleştirerek iOS ve Android için özgün oyunlar geliştiriyoruz.",
+      hero_btn_games: "Oyunları Keşfet",
       hero_btn_privacy: "Gizlilik Politikası",
 
       tile_nb_badge: "2.5D Aksiyon RPG",
@@ -60,10 +60,10 @@
       lr_f3_t: "Tek Elle Rahat Mobil Oynanış",
       lr_f3_d: "Dikey ekran tasarımı ve akıllı ipucu sistemiyle her yerde keyifle oyna.",
 
-      craft_eyebrow: "STÜDYO YAKLAŞIMI",
+      craft_eyebrow: "GELİŞTİRME YAKLAŞIMI",
       craft_title: "Oyunlarımızı büyüten dört temel ilke.",
       craft_lead:
-        "Küçük ve çevik bir ekip olarak büyük stüdyo kalitesini, hızlı karar alma ve detay takıntısıyla birleştiriyoruz.",
+        "Bağımsız ve çevik bir üretim anlayışıyla; yüksek görsel kaliteyi, hızlı yinelemeyi ve detay özenini birleştiriyoruz.",
       p1_t: "Oyun Tasarımı",
       p1_d: "İlk 10 saniyede kavranan, ustalaşması saatler süren tatmin edici temel döngüler.",
       p2_t: "Sanat & Atmosfer",
@@ -76,7 +76,7 @@
       man_eyebrow: "UÇTAN UCA ÜRETİM",
       man_title: "Fikirden mağazaya tek akışta üretim.",
       man_lead:
-        "Prototipten mağaza optimizasyonuna kadar tüm süreçleri kendi bünyemizde, doğrudan oyuncu geri bildirimleriyle geliştiriyoruz.",
+        "Prototipten mağaza optimizasyonuna kadar tüm süreçleri doğrudan oyuncu geri bildirimleriyle geliştiriyoruz.",
       s1_t: "Oynanabilir Prototip",
       s1_d: "Önce eğlenceyi ve kontrol hissini test ederiz; çalışmayan fikirleri erken eleriz.",
       s2_t: "Özgün Sanat & Ses Tasarımı",
@@ -91,59 +91,73 @@
       stat3_l: "Desteklenen Oyun İçi Dil (TR / EN / DE / ZH)",
       stat4_l: "Çapraz Platform — Google Play & App Store",
 
-      f_cta_title: "Sorularınız, destek talepleriniz veya iş birliği için buradayız.",
+      f_cta_title: "Sorularınız, destek talepleriniz veya geri bildiriminiz için buradayız.",
       f_cta_sub:
-        "Oyunlarımız hakkında geri bildirim paylaşmak, teknik destek almak veya basın kiti istemek için bize doğrudan ulaşabilirsiniz.",
+        "Oyunlarımız hakkında geri bildirim paylaşmak, teknik destek almak veya veri talebinde bulunmak için bize doğrudan ulaşabilirsiniz.",
       f_cta_mail: "E-posta Gönder",
       f_cta_copy: "Adresi Kopyala",
       f_brand_p:
-        "Atmosferik mobil aksiyon ve bulmaca oyunları üreten bağımsız oyun stüdyosu.",
+        "iOS ve Android için atmosferik mobil aksiyon ve bulmaca oyunları.",
       f_col_games: "Oyunlar",
-      f_col_studio: "Stüdyo",
       f_col_legal: "Yasal & Gizlilik",
+      f_col_support: "İletişim",
       f_link_terms: "Kullanım Koşulları",
       f_link_support: "Oyuncu Desteği",
       f_rights: "Tüm hakları saklıdır.",
-      toast_copied: "E-posta adresi kopyalandı!",
+      f_controller: "Veri sorumlusu: Yüksel Karcı",
+      toast_copied: "info@takdir.tr kopyalandı!",
 
-      /* Shared Privacy Policy UI */
+      /* Legal Pages UI */
       pp_badge: "Yasal Uyumluluk • Google Play & App Store",
       pp_title: "Genel Gizlilik Politikası",
       pp_sub:
-        "Nolva Games tarafından yayınlanan tüm mobil oyunlar (Nocturne Blade ve Lantern Road / Fener Yolu dahil) için geçerli genel stüdyo gizlilik politikası.",
+        "Yüksel Karcı tarafından yayınlanan tüm mobil oyunlar (Nocturne Blade ve Lantern Road / Fener Yolu dahil) için geçerli genel gizlilik ve veri koruma politikası.",
       pp_nb_title: "Nocturne Blade — Gizlilik Politikası",
       pp_nb_sub:
-        "NOCTURNE BLADE (com.nocturneblade.paris) mobil oyunu için Google Play ve Apple App Store kurallarına tam uyumlu özel gizlilik politikası ve kullanım koşulları.",
+        "NOCTURNE BLADE (com.nocturneblade.paris) mobil oyunu için Google Play ve Apple App Store kurallarına tam uyumlu özel gizlilik politikası.",
       pp_lr_title: "Lantern Road (Fener Yolu) — Gizlilik Politikası",
       pp_lr_sub:
-        "Lantern Road (Fener Yolu) mobil oyunu için özel gizlilik politikası ve kullanım koşulları sayfası.",
+        "Lantern Road (Fener Yolu) mobil oyunu için özel gizlilik politikası sayfası.",
+      terms_title: "Kullanım Koşulları",
+      terms_sub:
+        "Yüksel Karcı tarafından Google Play ve Apple App Store'da yayınlanan Nocturne Blade, Lantern Road (Fener Yolu) ve diğer mobil oyunların kullanım şartları.",
       pp_updated: "Son Güncelleme: 27 Kasım 2026",
       pp_back: "Ana Sayfaya Dön",
-      pp_tab_all: "Genel Stüdyo",
+      pp_tab_all: "Genel Gizlilik",
+      pp_tab_terms: "Kullanım Koşulları",
       pp_toc_title: "Bölümler",
+
       toc_1: "1. Kapsam & Uygulama",
       toc_2: "2. Toplanmayan Veriler",
       toc_3: "3. Reklamlar (AdMob)",
       toc_4: "4. Uygulama İçi Satın Alma",
       toc_5: "5. Yerel Kayıt Verileri",
       toc_6: "6. Çocukların Gizliliği",
-      toc_7: "7. Haklarınız & Veri Silme",
-      toc_8: "8. Kullanım Koşulları",
-      toc_9: "9. İletişim"
+      toc_7: "7. Haklarınız (KVKK m. 11)",
+      toc_8: "8. İletişim & Veri Sorumlusu",
+
+      ttoc_1: "1. Bu Koşullar Hakkında",
+      ttoc_2: "2. Lisans ve Kullanım Kapsamı",
+      ttoc_3: "3. Uygulama İçi Satın Alımlar",
+      ttoc_4: "4. Reklamlar ve Ödüller",
+      ttoc_5: "5. Fikri Mülkiyet Hakları",
+      ttoc_6: "6. Sorumluluğun Sınırlandırılması",
+      ttoc_7: "7. Uygulanacak Hukuk",
+      ttoc_8: "8. İletişim & Veri Sorumlusu"
     },
     en: {
       nav_games: "Games",
       nav_craft: "Craft",
-      nav_studio: "Studio",
       nav_privacy: "Privacy",
+      nav_terms: "Terms",
       nav_cta: "Get in Touch",
 
-      hero_badge: "Independent Mobile Game Studio • iOS & Android",
+      hero_badge: "Independent Mobile Game Developer • iOS & Android",
       hero_h1_1: "Atmospheric worlds,",
       hero_h1_2: "built to shine in the dark.",
       hero_desc:
-        "At Nolva Games, we unite tight gameplay feel, distinctive art direction, and rock-solid mobile performance in one focused creative pipeline.",
-      hero_btn_games: "Explore Our Games",
+        "Uniting tight gameplay feel, distinctive art direction, and rock-solid mobile performance to craft memorable games for iOS and Android.",
+      hero_btn_games: "Explore Games",
       hero_btn_privacy: "Privacy Policy",
 
       tile_nb_badge: "2.5D Action RPG",
@@ -190,7 +204,7 @@
       craft_eyebrow: "OUR APPROACH",
       craft_title: "Four pillars behind every release.",
       craft_lead:
-        "As a nimble two-developer studio, we pair big-studio visual polish with fast iteration and relentless attention to feel.",
+        "Combining agile independent development with high visual polish, fast iteration, and relentless attention to gameplay feel.",
       p1_t: "Game Design",
       p1_d: "Core loops you understand in 10 seconds and enjoy mastering for hours.",
       p2_t: "Art & Atmosphere",
@@ -203,7 +217,7 @@
       man_eyebrow: "END-TO-END PRODUCTION",
       man_title: "From first prototype to global store launch.",
       man_lead:
-        "We handle design, engineering, art direction, and store publishing in-house — guided directly by player feedback.",
+        "Design, engineering, art direction, and store publishing handled directly — guided by player feedback.",
       s1_t: "Playable Prototype",
       s1_d: "We test game feel and controls first, cutting ideas that don't feel great in hand.",
       s2_t: "Cohesive Art & Audio",
@@ -218,45 +232,59 @@
       stat3_l: "Supported In-Game Languages (EN / TR / DE / ZH)",
       stat4_l: "Cross-Platform — Google Play & App Store",
 
-      f_cta_title: "Questions, player support, or press inquiries?",
+      f_cta_title: "Questions, player support, or feedback?",
       f_cta_sub:
-        "Reach out directly for technical support, feedback on Nocturne Blade or Lantern Road, or studio collaborations.",
+        "Reach out directly for technical support, privacy requests, or feedback on Nocturne Blade and Lantern Road.",
       f_cta_mail: "Send Email",
       f_cta_copy: "Copy Address",
       f_brand_p:
-        "Independent game studio crafting atmospheric mobile action and puzzle adventures.",
+        "Atmospheric mobile action and puzzle adventures for iOS & Android.",
       f_col_games: "Games",
-      f_col_studio: "Studio",
       f_col_legal: "Legal & Privacy",
+      f_col_support: "Contact",
       f_link_terms: "Terms of Use",
       f_link_support: "Player Support",
       f_rights: "All rights reserved.",
-      toast_copied: "Email address copied!",
+      f_controller: "Data Controller: Yüksel Karcı",
+      toast_copied: "info@takdir.tr copied!",
 
-      /* Shared Privacy Policy UI */
+      /* Legal Pages UI */
       pp_badge: "Store Compliance • Google Play & App Store",
       pp_title: "General Privacy Policy",
       pp_sub:
-        "General studio privacy and data protection policy covering all mobile games published by Nolva Games, including Nocturne Blade and Lantern Road (Fener Yolu).",
+        "General privacy and data protection policy covering all mobile games published by Yüksel Karcı, including Nocturne Blade and Lantern Road (Fener Yolu).",
       pp_nb_title: "Nocturne Blade — Privacy Policy",
       pp_nb_sub:
-        "Dedicated Privacy Policy and Terms of Use for NOCTURNE BLADE (com.nocturneblade.paris), fully compliant with Google Play and Apple App Store requirements.",
+        "Dedicated Privacy Policy for NOCTURNE BLADE (com.nocturneblade.paris), fully compliant with Google Play and Apple App Store requirements.",
       pp_lr_title: "Lantern Road (Fener Yolu) — Privacy Policy",
       pp_lr_sub:
-        "Dedicated Privacy Policy and Terms of Use page for Lantern Road (Fener Yolu).",
+        "Dedicated Privacy Policy page for Lantern Road (Fener Yolu).",
+      terms_title: "Terms of Use",
+      terms_sub:
+        "Official Terms of Use for Nocturne Blade, Lantern Road (Fener Yolu), and all mobile games published by Yüksel Karcı on Google Play and the Apple App Store.",
       pp_updated: "Last Updated: November 27, 2026",
       pp_back: "Back to Home",
-      pp_tab_all: "General Studio",
+      pp_tab_all: "General Privacy",
+      pp_tab_terms: "Terms of Use",
       pp_toc_title: "Sections",
+
       toc_1: "1. Scope & Application",
       toc_2: "2. Data Not Collected",
       toc_3: "3. Advertising (AdMob)",
       toc_4: "4. In-App Purchases",
       toc_5: "5. Local Save Data",
       toc_6: "6. Children's Privacy",
-      toc_7: "7. Your Rights & Deletion",
-      toc_8: "8. Terms of Use",
-      toc_9: "9. Contact Us"
+      toc_7: "7. Your Rights (KVKK / GDPR)",
+      toc_8: "8. Contact & Data Controller",
+
+      ttoc_1: "1. About These Terms",
+      ttoc_2: "2. License & Scope of Use",
+      ttoc_3: "3. In-App Purchases & Refunds",
+      ttoc_4: "4. Advertisements & Rewards",
+      ttoc_5: "5. Intellectual Property",
+      ttoc_6: "6. Limitation of Liability",
+      ttoc_7: "7. Governing Law",
+      ttoc_8: "8. Contact & Data Controller"
     }
   };
 
@@ -264,12 +292,12 @@
      1. Language Engine (TR / EN synced across all pages)
      ------------------------------------------------------------------------ */
   const defaultLang = document.documentElement.dataset.defaultLang || "tr";
-  let currentLang = localStorage.getItem("nolva_lang") || defaultLang;
+  let currentLang = localStorage.getItem("site_lang_yk") || defaultLang;
   if (!I18N[currentLang]) currentLang = "tr";
 
   function applyLanguage(lang) {
     currentLang = lang;
-    localStorage.setItem("nolva_lang", lang);
+    localStorage.setItem("site_lang_yk", lang);
     document.documentElement.lang = lang;
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -313,7 +341,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Smooth Animated Anchor Scroll + Active TOC Scroll-Spy (Privacy Pages!)
+     3. Smooth Animated Anchor Scroll + Active TOC Scroll-Spy
      ------------------------------------------------------------------------ */
   const tocLinks = Array.from(document.querySelectorAll(".policy_toc a[href^='#']"));
 
@@ -447,7 +475,7 @@
   const toast = document.getElementById("toast");
   if (copyBtn && toast) {
     copyBtn.addEventListener("click", () => {
-      const email = copyBtn.dataset.email || "mustafa.cici12@hotmail.com";
+      const email = copyBtn.dataset.email || "info@takdir.tr";
       if (navigator.clipboard) navigator.clipboard.writeText(email).catch(() => {});
       toast.textContent = I18N[currentLang].toast_copied;
       toast.classList.add("is-visible");

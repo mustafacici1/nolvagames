@@ -1369,6 +1369,44 @@ body[data-scrolling-started="true"] .nav_inner {
   margin-top: 14px;
 }
 
+.controller_footnote {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hairline);
+  font-size: 0.82rem;
+  color: var(--dark-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.controller_footnote a {
+  color: var(--dark-3);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.controller_footnote a:hover {
+  color: var(--black);
+}
+
+.footer_controller_note {
+  width: 100%;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.36);
+}
+
+.footer_controller_note a {
+  color: rgba(255, 255, 255, 0.48);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .policy_card h2 {
   font-family: var(--font-display);
   font-size: 1.45rem;
