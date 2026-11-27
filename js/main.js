@@ -11,7 +11,7 @@
       nav_terms: "Koşullar",
       nav_cta: "İletişime Geç",
 
-      hero_badge: "Bağımsız Mobil Oyun Geliştiricisi • iOS & Android",
+      hero_badge: "Bağımsız Mobil Oyun Stüdyosu • iOS & Android",
       hero_h1_1: "Karanlıkta parlayan,",
       hero_h1_2: "unutulmaz mobil dünyalar.",
       hero_desc:
@@ -111,7 +111,7 @@
       pp_badge: "Yasal Uyumluluk • Google Play & App Store",
       pp_title: "Genel Gizlilik Politikası",
       pp_sub:
-        "Yüksel Karcı tarafından yayınlanan tüm mobil oyunlar (Nocturne Blade ve Lantern Road / Fener Yolu dahil) için geçerli genel gizlilik ve veri koruma politikası.",
+        "Nolva Games tarafından yayınlanan tüm mobil oyunlar (Nocturne Blade ve Lantern Road / Fener Yolu dahil) için geçerli genel gizlilik ve veri koruma politikası.",
       pp_nb_title: "Nocturne Blade — Gizlilik Politikası",
       pp_nb_sub:
         "NOCTURNE BLADE (com.nocturneblade.paris) mobil oyunu için Google Play ve Apple App Store kurallarına tam uyumlu özel gizlilik politikası.",
@@ -120,7 +120,7 @@
         "Lantern Road (Fener Yolu) mobil oyunu için özel gizlilik politikası sayfası.",
       terms_title: "Kullanım Koşulları",
       terms_sub:
-        "Yüksel Karcı tarafından Google Play ve Apple App Store'da yayınlanan Nocturne Blade, Lantern Road (Fener Yolu) ve diğer mobil oyunların kullanım şartları.",
+        "Nolva Games tarafından Google Play ve Apple App Store'da yayınlanan Nocturne Blade, Lantern Road (Fener Yolu) ve diğer mobil oyunların kullanım şartları.",
       pp_updated: "Son Güncelleme: 27 Kasım 2026",
       pp_back: "Ana Sayfaya Dön",
       pp_tab_all: "Genel Gizlilik",
@@ -152,7 +152,7 @@
       nav_terms: "Terms",
       nav_cta: "Get in Touch",
 
-      hero_badge: "Independent Mobile Game Developer • iOS & Android",
+      hero_badge: "Independent Mobile Game Studio • iOS & Android",
       hero_h1_1: "Atmospheric worlds,",
       hero_h1_2: "built to shine in the dark.",
       hero_desc:
@@ -252,7 +252,7 @@
       pp_badge: "Store Compliance • Google Play & App Store",
       pp_title: "General Privacy Policy",
       pp_sub:
-        "General privacy and data protection policy covering all mobile games published by Yüksel Karcı, including Nocturne Blade and Lantern Road (Fener Yolu).",
+        "General privacy and data protection policy covering all mobile games published by Nolva Games, including Nocturne Blade and Lantern Road (Fener Yolu).",
       pp_nb_title: "Nocturne Blade — Privacy Policy",
       pp_nb_sub:
         "Dedicated Privacy Policy for NOCTURNE BLADE (com.nocturneblade.paris), fully compliant with Google Play and Apple App Store requirements.",
@@ -261,7 +261,7 @@
         "Dedicated Privacy Policy page for Lantern Road (Fener Yolu).",
       terms_title: "Terms of Use",
       terms_sub:
-        "Official Terms of Use for Nocturne Blade, Lantern Road (Fener Yolu), and all mobile games published by Yüksel Karcı on Google Play and the Apple App Store.",
+        "Official Terms of Use for Nocturne Blade, Lantern Road (Fener Yolu), and all mobile games published by Nolva Games on Google Play and the Apple App Store.",
       pp_updated: "Last Updated: November 27, 2026",
       pp_back: "Back to Home",
       pp_tab_all: "General Privacy",
